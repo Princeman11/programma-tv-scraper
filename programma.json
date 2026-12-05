@@ -1,24 +1,8 @@
 {
-  "date": "2026-12-04",
-  "updated": "2026-12-04T23:39:53.179Z",
-  "total": 118,
+  "date": "2026-12-05",
+  "updated": "2026-12-05T14:03:55.619Z",
+  "total": 71,
   "games": [
-    {
-      "time": "01:00",
-      "home": "Ποδόσφαιρο | Superbet League 2 | Μα",
-      "away": "ΠΑΟΚ Β’ | 13η Αγωνιστική",
-      "channel": "ERT2",
-      "sport": "Ποδόσφαιρο",
-      "league": ""
-    },
-    {
-      "time": "13:00",
-      "home": "Ποδόσφαιρο | Superbet League 2 | Ελ",
-      "away": "Αστέρας Τρίπολης Β’ | 14η Αγωνιστικ",
-      "channel": "ERT2",
-      "sport": "Ποδόσφαιρο",
-      "league": ""
-    },
     {
       "time": "15:15",
       "home": "Πόλο | Α1 Κατηγορία | Βουλιαγμένη",
@@ -44,252 +28,12 @@
       "league": ""
     },
     {
-      "time": "00:00",
-      "home": "ΑΕΚ Λάρνακας",
-      "away": "ΑΕΛ Λεμεσού",
-      "channel": "Magenta Sport 3",
-      "sport": "Ποδόσφαιρο",
-      "league": ""
-    },
-    {
-      "time": "00:00",
-      "home": "Σουηδία",
-      "away": "Ερζεγοβίνη",
-      "channel": "Novasports 2 HD",
-      "sport": "Ποδόσφαιρο",
-      "league": "UEFA Nations League"
-    },
-    {
-      "time": "00:00",
-      "home": "Λίβερπουλ",
-      "away": "Μάντσεστερ Γιουνάιτεντ",
-      "channel": "Novasports Premier League",
-      "sport": "Ποδόσφαιρο",
-      "league": "Premier League"
-    },
-    {
-      "time": "00:00",
-      "home": "Μπεσίκτας",
-      "away": "Παναθηναϊκός",
-      "channel": "Novasports Start HD",
-      "sport": "Μπάσκετ",
-      "league": ""
-    },
-    {
-      "time": "00:15",
-      "home": "Ομόνοια",
-      "away": "Πάφος",
-      "channel": "Magenta Sport Start",
-      "sport": "Ποδόσφαιρο",
-      "league": ""
-    },
-    {
-      "time": "01:00",
-      "home": "Βιτόρια Γκιμαράες",
-      "away": "Εστρέλα",
-      "channel": "Magenta Sport 2",
-      "sport": "Ποδόσφαιρο",
-      "league": ""
-    },
-    {
-      "time": "01:00",
-      "home": "Μπεσίκτας",
-      "away": "Φενέρμπαχτσε",
-      "channel": "Magenta Sport 4",
-      "sport": "Ποδόσφαιρο",
-      "league": "Super League"
-    },
-    {
-      "time": "01:00",
-      "home": "Ολυμπιακός",
-      "away": "Βιλερμπάν",
-      "channel": "Novasports Prime HD",
-      "sport": "Μπάσκετ",
-      "league": ""
-    },
-    {
-      "time": "10:00",
-      "home": "Αμβούργο",
-      "away": "Μπάγερν Μονάχου",
-      "channel": "Novasports Prime HD",
-      "sport": "Ποδόσφαιρο",
-      "league": "Bundesliga"
-    },
-    {
-      "time": "10:00",
-      "home": "Σέφιλντ Γιουνάιτεντ",
-      "away": "Κρίσταλ Πάλας",
-      "channel": "Novasports Premier League",
-      "sport": "Ποδόσφαιρο",
-      "league": "Premier League"
-    },
-    {
-      "time": "11:00",
-      "home": "Παρί Σεν Ζερμέν",
-      "away": "Ρόμα",
-      "channel": "Magenta Sport 1",
-      "sport": "Ποδόσφαιρο",
-      "league": "UEFA Champions League"
-    },
-    {
-      "time": "11:30",
-      "home": "Μπολόνια",
-      "away": "Ρόμα",
-      "channel": "Magenta Sport 2",
-      "sport": "Ποδόσφαιρο",
-      "league": "Serie A"
-    },
-    {
-      "time": "11:30",
-      "home": "Τουρκία",
-      "away": "Γαλλία",
-      "channel": "Novasports 1 HD",
-      "sport": "Ποδόσφαιρο",
-      "league": "UEFA Nations League"
-    },
-    {
-      "time": "11:35",
-      "home": "Κλίβελαντ Καβαλίερς",
-      "away": "Μαϊάμι Χιτ",
-      "channel": "Magenta Sport 4",
-      "sport": "Μπάσκετ",
-      "league": "NBA"
-    },
-    {
-      "time": "12:00",
-      "home": "Σέφιλντ Γιουνάιτεντ",
-      "away": "Γουέστ Χαμ",
-      "channel": "Magenta Sport 3",
-      "sport": "Ποδόσφαιρο",
-      "league": ""
-    },
-    {
-      "time": "12:00",
-      "home": "Τένις: Μπεν Σέλτον",
-      "away": "Κάρλος Αλκαράθ",
-      "channel": "Magenta Sport Start",
-      "sport": "Τένις",
-      "league": ""
-    },
-    {
-      "time": "12:00",
-      "home": "Χέρτα Βερολίνου",
-      "away": "Καρλσρούη",
-      "channel": "Novasports 2 HD",
-      "sport": "Ποδόσφαιρο",
-      "league": "Bundesliga"
-    },
-    {
-      "time": "12:00",
-      "home": "Χόφενχαϊμ",
-      "away": "Άουγκσμπουργκ",
-      "channel": "Novasports 3 HD",
-      "sport": "Ποδόσφαιρο",
-      "league": "Bundesliga"
-    },
-    {
-      "time": "12:00",
-      "home": "Ντουμπάι",
-      "away": "Παρτίζαν",
-      "channel": "Novasports 4 HD",
-      "sport": "Μπάσκετ",
-      "league": ""
-    },
-    {
-      "time": "12:00",
-      "home": "Μπόσνα",
-      "away": "Μπότεβγκραντ",
-      "channel": "Novasports 5 HD",
-      "sport": "Μπάσκετ",
-      "league": ""
-    },
-    {
-      "time": "12:00",
-      "home": "PSV Αϊντχόφεν",
-      "away": "Γκόου Αχέντ Ιγκλς",
-      "channel": "Novasports Prime HD",
-      "sport": "Ποδόσφαιρο",
-      "league": "Eredivisie"
-    },
-    {
-      "time": "12:55",
-      "home": "Αλαβές",
-      "away": "Εσπανιόλ",
-      "channel": "Magenta Sport 3 League",
-      "sport": "Ποδόσφαιρο",
-      "league": "LaLiga"
-    },
-    {
-      "time": "13:00",
-      "home": "Κρίσταλ Πάλας",
-      "away": "Ρεάλ Σοσιεδάδ",
-      "channel": "Magenta Sport 1",
-      "sport": "Ποδόσφαιρο",
-      "league": "UEFA Europa League"
-    },
-    {
-      "time": "13:15",
-      "home": "Μπουργκ",
-      "away": "Ουλμ",
-      "channel": "Novasports Start HD",
-      "sport": "Μπάσκετ",
-      "league": ""
-    },
-    {
-      "time": "13:30",
-      "home": "Σπόρτινγκ Λισαβόνας",
-      "away": "Μαρίτιμο",
-      "channel": "Magenta Sport 2",
-      "sport": "Ποδόσφαιρο",
-      "league": ""
-    },
-    {
-      "time": "13:30",
-      "home": "Νήσοι Φερόες",
-      "away": "Καζακστάν",
-      "channel": "Novasports 1 HD",
-      "sport": "Ποδόσφαιρο",
-      "league": "UEFA Nations League"
-    },
-    {
       "time": "14:00",
       "home": "Μαϊάμι Χιτ",
       "away": "Ατλάντα Χοκς",
       "channel": "Magenta Sport 4",
       "sport": "Μπάσκετ",
       "league": "NBA"
-    },
-    {
-      "time": "14:00",
-      "home": "Φορτούνα Σίταρντ",
-      "away": "Φέγενορντ",
-      "channel": "Novasports 2 HD",
-      "sport": "Ποδόσφαιρο",
-      "league": "Eredivisie"
-    },
-    {
-      "time": "14:00",
-      "home": "Κολωνία",
-      "away": "Έλβερσμπεργκ",
-      "channel": "Novasports 3 HD",
-      "sport": "Ποδόσφαιρο",
-      "league": "Bundesliga"
-    },
-    {
-      "time": "14:00",
-      "home": "Μπότεβγκραντ",
-      "away": "ΠΑΟΚ",
-      "channel": "Novasports 5 HD",
-      "sport": "Μπάσκετ",
-      "league": ""
-    },
-    {
-      "time": "14:00",
-      "home": "Στουτγκάρδη",
-      "away": "Άιντραχτ Φρανκφούρτης",
-      "channel": "Novasports Prime HD",
-      "sport": "Ποδόσφαιρο",
-      "league": "Bundesliga"
     },
     {
       "time": "14:30",
@@ -484,6 +228,14 @@
       "league": "Eredivisie"
     },
     {
+      "time": "18:00",
+      "home": "Τένις: Αλεξάντερ Ζβέρεφ",
+      "away": "Κάρλος Αλκαράθ",
+      "channel": "Magenta Sport 6",
+      "sport": "Τένις",
+      "league": ""
+    },
+    {
       "time": "19:00",
       "home": "Φροζινόνε",
       "away": "Ίντερ (Ζ)",
@@ -538,22 +290,6 @@
       "channel": "Novasports Premier League",
       "sport": "Ποδόσφαιρο",
       "league": "Premier League"
-    },
-    {
-      "time": "02:00",
-      "home": "Νόρτζελαντ",
-      "away": "Παναθηναϊκός",
-      "channel": "Magenta Sport 1",
-      "sport": "Ποδόσφαιρο",
-      "league": ""
-    },
-    {
-      "time": "02:00",
-      "home": "Ομόνοια",
-      "away": "Πάφος",
-      "channel": "Magenta Sport 3",
-      "sport": "Ποδόσφαιρο",
-      "league": ""
     },
     {
       "time": "20:00",
@@ -700,6 +436,14 @@
       "league": ""
     },
     {
+      "time": "23:15",
+      "home": "Βόλεϊ: Νοβάρα",
+      "away": "Ρεζόφ",
+      "channel": "Magenta Sport 6",
+      "sport": "Ποδόσφαιρο",
+      "league": "Champions League"
+    },
+    {
       "time": "23:30",
       "home": "Ολυμπιακός",
       "away": "Βιλερμπάν",
@@ -714,134 +458,6 @@
       "channel": "Magenta Sport 1",
       "sport": "Ποδόσφαιρο",
       "league": "UEFA Champions League"
-    },
-    {
-      "time": "03:00",
-      "home": "Μπολόνια",
-      "away": "Ρόμα",
-      "channel": "Magenta Sport 2",
-      "sport": "Ποδόσφαιρο",
-      "league": "Serie A"
-    },
-    {
-      "time": "03:30",
-      "home": "Περιστέρι",
-      "away": "Βαρέζε",
-      "channel": "Magenta Sport 4",
-      "sport": "Ποδόσφαιρο",
-      "league": "Champions League"
-    },
-    {
-      "time": "03:55",
-      "home": "ΑΕΚ",
-      "away": "Φάλκο",
-      "channel": "Magenta Sport Start",
-      "sport": "Ποδόσφαιρο",
-      "league": "Champions League"
-    },
-    {
-      "time": "04:00",
-      "home": "Λιλ",
-      "away": "Μπάγερν Μονάχου",
-      "channel": "Magenta Sport 1",
-      "sport": "Ποδόσφαιρο",
-      "league": "UEFA Champions League"
-    },
-    {
-      "time": "04:00",
-      "home": "Σέφιλντ Γιουνάιτεντ",
-      "away": "Γουέστ Χαμ",
-      "channel": "Magenta Sport 3",
-      "sport": "Ποδόσφαιρο",
-      "league": ""
-    },
-    {
-      "time": "05:00",
-      "home": "Σπόρτινγκ Λισαβόνας",
-      "away": "Μαρίτιμο",
-      "channel": "Magenta Sport 2",
-      "sport": "Ποδόσφαιρο",
-      "league": ""
-    },
-    {
-      "time": "06:00",
-      "home": "Κρίσταλ Πάλας",
-      "away": "Ρεάλ Σοσιεδάδ",
-      "channel": "Magenta Sport 1",
-      "sport": "Ποδόσφαιρο",
-      "league": "UEFA Europa League"
-    },
-    {
-      "time": "06:00",
-      "home": "Ομόνοια",
-      "away": "Πάφος",
-      "channel": "Magenta Sport 3",
-      "sport": "Ποδόσφαιρο",
-      "league": ""
-    },
-    {
-      "time": "06:00",
-      "home": "Τενερίφη",
-      "away": "Μπαρτσελόνα",
-      "channel": "Magenta Sport 4",
-      "sport": "Μπάσκετ",
-      "league": "ACB"
-    },
-    {
-      "time": "07:00",
-      "home": "Βιτόρια Γκιμαράες",
-      "away": "Εστρέλα",
-      "channel": "Magenta Sport 2",
-      "sport": "Ποδόσφαιρο",
-      "league": ""
-    },
-    {
-      "time": "07:40",
-      "home": "Βόλεϊ: Νοβάρα",
-      "away": "Ρεζόφ",
-      "channel": "Magenta Sport 6",
-      "sport": "Ποδόσφαιρο",
-      "league": "Champions League"
-    },
-    {
-      "time": "07:55",
-      "home": "Άντβερπ Τζάιαντς",
-      "away": "Σαλόν Βίλπας",
-      "channel": "Magenta Sport 4",
-      "sport": "Ποδόσφαιρο",
-      "league": "Champions League"
-    },
-    {
-      "time": "08:00",
-      "home": "Σπόρτινγκ Λισαβόνας",
-      "away": "Μάντσεστερ Γιουνάιτεντ",
-      "channel": "Magenta Sport 1",
-      "sport": "Ποδόσφαιρο",
-      "league": "UEFA Champions League"
-    },
-    {
-      "time": "08:00",
-      "home": "Αμερικάνικο Ποδόσφαιρο: Λος Άντζελε",
-      "away": "Κάνσας Σίτι Τσιφς",
-      "channel": "Magenta Sport 3",
-      "sport": "Ποδόσφαιρο",
-      "league": ""
-    },
-    {
-      "time": "09:00",
-      "home": "Ίντερ",
-      "away": "Τζένοα",
-      "channel": "Magenta Sport 2",
-      "sport": "Ποδόσφαιρο",
-      "league": "Serie A"
-    },
-    {
-      "time": "09:30",
-      "home": "Κόσοβο",
-      "away": "Ιρλανδία",
-      "channel": "Novasports 1 HD",
-      "sport": "Ποδόσφαιρο",
-      "league": "UEFA Nations League"
     },
     {
       "time": "00:00",
@@ -874,6 +490,14 @@
       "channel": "Novasports 2 HD",
       "sport": "Ποδόσφαιρο",
       "league": "UEFA Nations League"
+    },
+    {
+      "time": "00:00",
+      "home": "Μπεσίκτας",
+      "away": "Παναθηναϊκός",
+      "channel": "Novasports Prime HD",
+      "sport": "Μπάσκετ",
+      "league": ""
     },
     {
       "time": "00:00",
